@@ -1,7 +1,7 @@
 let playerScore = 0;
 let computerScore = 0;
 
-playGame();
+// playGame();
 
 function getComputerChoice(){
     const choices = ["paper", "rock", "scissors"];
@@ -9,9 +9,9 @@ function getComputerChoice(){
     return choices[Math.floor(Math.random() * 3)];
 }
 
-function getPlayerChoice(){
-    return window.prompt("Enter your choice between paper, rock, or scissors,").toLowerCase();
-}
+// function getPlayerChoice(){
+//     return window.prompt("Enter your choice between paper, rock, or scissors,").toLowerCase();
+// }
 
 function playRound(playerChoice, computerChoice){
     if (playerChoice === computerChoice){
