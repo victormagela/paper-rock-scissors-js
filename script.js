@@ -77,8 +77,25 @@ function playGame(playerChoice){
         computerScoreDisplay.textContent = `Computer: ${computerScore}`;
 
     if (playerScore == 5){
-        console.log(`Yay! You won! Scores: ${playerScore} - ${computerScore}`);
-    } else {
-        console.log(`Aah, you lost! Scores: ${playerScore} - ${computerScore}`);
+        alert("Congratulation! You won!");
+
+        playerDisplay.textContent = "Player:";
+        computerDisplay.textContent = "Computer:";
+        resultDisplay.textContent = "";
+        playerScoreDisplay.textContent = "Player: 0";
+        computerScoreDisplay.textContent = "Computer: 0";
+        playerScore = 0;
+        computerScore = 0;
+
+    } else if (computerScore == 5){
+        alert("Ah, you lost! Better luck next time!")
+
+        playerDisplay.textContent = "Player:";
+        computerDisplay.textContent = "Computer:";
+        resultDisplay.textContent = "";
+        playerScoreDisplay.textContent = "Player: 0";
+        computerScoreDisplay.textContent = "Computer: 0";
+        playerScore = 0;
+        computerScore = 0;
     }
 }
