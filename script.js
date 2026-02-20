@@ -11,6 +11,9 @@ const rockButton = document.querySelector("#rock");
 const paperButton = document.querySelector("#paper");
 const scissorsButton = document.querySelector("#scissors");
 
+rockButton.addEventListener("click", () => playGame("rock"));
+paperButton.addEventListener("click", () => playGame("paper"));
+scissorsButton.addEventListener("click", () => playGame("scissors"));
 
 function getComputerChoice(){
     const choices = ["paper", "rock", "scissors"];
@@ -58,12 +61,10 @@ function playRound(playerChoice, computerChoice){
 }
 
 function playGame(playerChoice){
-    while (playerScore < 5 && computerScore < 5){
         let computerChoice = getComputerChoice();
 
         playRound(playerChoice, computerChoice);
         console.log(`current scoreboard: Player(${playerScore}) x Computer(${computerScore})`)
-    }
 
     if (playerScore == 5){
         console.log(`Yay! You won! Scores: ${playerScore} - ${computerScore}`);
