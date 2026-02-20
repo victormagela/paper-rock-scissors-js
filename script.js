@@ -1,17 +1,22 @@
 let playerScore = 0;
 let computerScore = 0;
 
-// playGame();
+const playerDisplay = document.querySelector("#player-choice");
+const computerDisplay = document.querySelector("computer-choice");
+const resultDisplay = document.querySelector(".display-result");
+const playerScoreDisplay = document.querySelector("#player-score");
+const computerScoreDisplay = document.querySelector("#computer-score");
+
+const rockButton = document.querySelector("#rock");
+const paperButton = document.querySelector("#paper");
+const scissorsButton = document.querySelector("#scissors");
+
 
 function getComputerChoice(){
     const choices = ["paper", "rock", "scissors"];
 
     return choices[Math.floor(Math.random() * 3)];
 }
-
-// function getPlayerChoice(){
-//     return window.prompt("Enter your choice between paper, rock, or scissors,").toLowerCase();
-// }
 
 function playRound(playerChoice, computerChoice){
     if (playerChoice === computerChoice){
@@ -52,9 +57,8 @@ function playRound(playerChoice, computerChoice){
     }
 }
 
-function playGame(){
+function playGame(playerChoice){
     while (playerScore < 5 && computerScore < 5){
-        let playerChoice = getPlayerChoice();
         let computerChoice = getComputerChoice();
 
         playRound(playerChoice, computerChoice);
